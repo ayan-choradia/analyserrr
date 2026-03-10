@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+yfinance
+statsmodels
+scipy
+jupyter
+ipykernel
+nbformat
+nbclient
+nbconvert
